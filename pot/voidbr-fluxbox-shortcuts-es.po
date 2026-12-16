@@ -1,0 +1,203 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-fluxbox-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-fluxbox-shortcuts\n"
+"POT-Creation-Date: 2026-12-15 17:42-0400\n"
+"PO-Revision-Date: 2026-12-15 17:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:16
+msgid "Geral"
+msgstr "General"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:17
+msgid "Abrir terminal"
+msgstr "Abrir terminal"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:18
+msgid "Abrir lançador de aplicativos (rofi)"
+msgstr "Abrir el lanzador de aplicaciones (rofi)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:19
+msgid "Abrir lançador de comandos (rofi run)"
+msgstr "Abrir el lanzador de comandos (rofi run)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:20
+msgid "Abrir gerenciador de arquivos"
+msgstr "Abrir el gestor de archivos"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:21
+msgid "Abrir navegador"
+msgstr "Abrir el navegador"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:22
+msgid "Bloquear tela"
+msgstr "Bloquear la pantalla"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:23
+msgid "Recarregar configuração do Fluxbox"
+msgstr "Recargar la configuración de Fluxbox"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:24
+msgid "Menu de energia (desligar/reiniciar/logout)"
+msgstr "Menú de energía (apagar/reiniciar/cerrar sesión)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:25
+msgid "Encerrar processo em foco (xkill)"
+msgstr "Terminar el proceso con foco (xkill)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:26
+msgid "Capturar tela"
+msgstr "Capturar la pantalla"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:28
+msgid "Janelas"
+msgstr "Ventanas"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:29
+msgid "Fechar janela em foco"
+msgstr "Cerrar la ventana enfocada"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:30
+msgid "Matar janela em foco (kill)"
+msgstr "Matar la ventana con foco (kill)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:31
+msgid "Tela cheia"
+msgstr "Pantalla completa"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:32
+msgid "Maximizar janela"
+msgstr "Maximizar la ventana"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:33
+msgid "Alternar decorações da janela"
+msgstr "Alternar decoraciones de la ventana"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:34
+msgid "Próxima janela"
+msgstr "Ventana siguiente"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:35
+msgid "Janela anterior"
+msgstr "Ventana anterior"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:36
+msgid "Alternar entre janelas"
+msgstr "Alternar entre ventanas"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:37
+msgid "Alternar entre janelas (ordem inversa)"
+msgstr "Alternar entre ventanas (orden inverso)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:39
+msgid "Encaixe de Janelas"
+msgstr "Encaje de ventanas"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:40
+msgid "Encaixar na metade esquerda"
+msgstr "Encajar en la mitad izquierda"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:41
+msgid "Encaixar na metade direita"
+msgstr "Encajar en la mitad derecha"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:42
+msgid "Encaixar na metade superior"
+msgstr "Encajar en la mitad superior"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:43
+msgid "Encaixar na metade inferior"
+msgstr "Encajar en la mitad inferior"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:45
+msgid "Áreas de Trabalho"
+msgstr "Áreas de trabajo"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:46 usr/local/bin/voidbr-fluxbox-shortcuts:63
+msgid "Alternar área de trabalho"
+msgstr "Cambiar de área de trabajo"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:47
+msgid "Mover janela para a área de trabalho"
+msgstr "Mover la ventana al área de trabajo"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:48
+msgid "Próxima área de trabalho"
+msgstr "Siguiente área de trabajo"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:49
+msgid "Área de trabalho anterior"
+msgstr "Área de trabajo anterior"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:51
+msgid "Multimídia"
+msgstr "Multimedia"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:52
+msgid "Aumentar volume"
+msgstr "Subir el volumen"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:53
+msgid "Diminuir volume"
+msgstr "Bajar el volumen"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:54
+msgid "Ativar/Desativar mudo"
+msgstr "Silenciar/Activar sonido"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:55
+msgid "Aumentar brilho"
+msgstr "Subir el brillo"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:56
+msgid "Diminuir brilho"
+msgstr "Bajar el brillo"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:58
+msgid "Mouse"
+msgstr "Ratón"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:59
+msgid "Menu de aplicativos (root menu)"
+msgstr "Menú de aplicaciones (root menu)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:60
+msgid "Menu de janelas/workspace"
+msgstr "Menú de ventanas/área de trabajo"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:61
+msgid "Mover janela"
+msgstr "Mover ventana"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:62
+msgid "Redimensionar janela"
+msgstr "Cambiar el tamaño de la ventana"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:64
+msgid "Enrolar/desenrolar janela (shade)"
+msgstr "Enrollar/desenrollar la ventana (shade)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:66
+msgid "VoidBR"
+msgstr "VoidBR"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:67 usr/local/bin/voidbr-fluxbox-shortcuts:85 usr/local/bin/voidbr-fluxbox-shortcuts:96
+msgid "Atalhos do VoidBR Fluxbox"
+msgstr "Atajos de VoidBR Fluxbox"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:107
+msgid "Pesquisar atalhos..."
+msgstr "Buscar atajos..."
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:145
+msgid "Fechar"
+msgstr "Cerrar"

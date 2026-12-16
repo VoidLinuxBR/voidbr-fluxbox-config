@@ -1,0 +1,123 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-fluxbox-tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-fluxbox-tweaks\n"
+"POT-Creation-Date: 2026-12-15 17:42-0400\n"
+"PO-Revision-Date: 2026-12-15 17:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/bin/voidbr-fluxbox-tweaks:85
+msgid "Fechar a janela"
+msgstr "關閉視窗"
+
+#: usr/bin/voidbr-fluxbox-tweaks:85
+msgid "Forçar o fechamento"
+msgstr "強制關閉"
+
+#: usr/bin/voidbr-fluxbox-tweaks:86
+msgid "Maximizar"
+msgstr "最大化"
+
+#: usr/bin/voidbr-fluxbox-tweaks:86
+msgid "Mostrar/esconder a moldura"
+msgstr "顯示/隱藏邊框"
+
+#: usr/bin/voidbr-fluxbox-tweaks:87
+msgid "Próxima janela"
+msgstr "下一個視窗"
+
+#: usr/bin/voidbr-fluxbox-tweaks:87
+msgid "Janela anterior"
+msgstr "上一個視窗"
+
+#: usr/bin/voidbr-fluxbox-tweaks:88
+msgid "Menu do Fluxbox"
+msgstr "Fluxbox 選單"
+
+#: usr/bin/voidbr-fluxbox-tweaks:88
+msgid "Menu das áreas de trabalho"
+msgstr "工作區選單"
+
+#: usr/bin/voidbr-fluxbox-tweaks:89
+msgid "Sair do Fluxbox"
+msgstr "離開 Fluxbox"
+
+#: usr/bin/voidbr-fluxbox-tweaks:89
+msgid "Recarregar o Fluxbox"
+msgstr "重新載入 Fluxbox"
+
+#: usr/bin/voidbr-fluxbox-tweaks:90
+msgid "Reiniciar o Fluxbox"
+msgstr "重新啟動 Fluxbox"
+
+#: usr/bin/voidbr-fluxbox-tweaks:90
+msgid "Minimizar"
+msgstr "最小化"
+
+#: usr/bin/voidbr-fluxbox-tweaks:91
+msgid "Tela cheia"
+msgstr "全螢幕"
+
+#: usr/bin/voidbr-fluxbox-tweaks:91
+msgid "Próxima área de trabalho"
+msgstr "下一個工作區"
+
+#: usr/bin/voidbr-fluxbox-tweaks:92
+msgid "Área de trabalho anterior"
+msgstr "上一個工作區"
+
+#: usr/bin/voidbr-fluxbox-tweaks:117
+msgid "Aparência, janelas, barra, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "外觀、視窗、列、桌布、工作區、鍵盤和滑鼠"
+
+#: usr/bin/voidbr-fluxbox-tweaks:139
+msgid "📝 Editar os atalhos (~/.fluxbox/keys)"
+msgstr "📝 編輯快速鍵（~/.fluxbox/keys）"
+
+#: usr/bin/voidbr-fluxbox-tweaks:140
+msgid "📝 Editar o startup (~/.fluxbox/startup)"
+msgstr "📝 編輯 startup（~/.fluxbox/startup）"
+
+#: usr/bin/voidbr-fluxbox-tweaks:141
+msgid "Volta ao Fluxbox original: a configuração de fábrica, com a barra do próprio Fluxbox, sem a polybar nem nada do VoidBR."
+msgstr "還原為原版 Fluxbox：原廠設定，使用 Fluxbox 自己的列，沒有 polybar，也不含 VoidBR 內容。"
+
+#: usr/bin/voidbr-fluxbox-tweaks:143
+msgid "Volta ao visual VoidBR completo: estilo Tokyo Night, polybar, atalhos e papel de parede."
+msgstr "還原完整的 VoidBR 外觀：Tokyo Night 風格、polybar、快速鍵和桌布。"
+
+#: usr/bin/voidbr-fluxbox-tweaks:145
+msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "~/.fluxbox 資料夾會被移除，Fluxbox 在下次登入時建立原廠設定：Fluxbox 自己的列，沒有 polybar，也沒有 VoidBR 桌布。要還原，請使用 VoidBR 預設按鈕，或在終端機執行 voidbr-fluxbox-tweaks --padrao-voidbr。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
+
+#: usr/bin/voidbr-fluxbox-tweaks:150
+msgid "A barra do VoidBR é a polybar (~/.config/polybar/config.ini)."
+msgstr "VoidBR 的列是 polybar（~/.config/polybar/config.ini）。"
+
+#: usr/bin/voidbr-fluxbox-tweaks:218
+#, python-format
+msgid "%s não existe (use o Padrão VoidBR)."
+msgstr "%s 不存在（請使用 VoidBR 預設）。"
+
+#: usr/bin/voidbr-fluxbox-tweaks:221
+#, python-format
+msgid "a seção [bar/main] não está no %s."
+msgstr "%s 中沒有 [bar/main] 區段。"
+
+#: usr/bin/voidbr-fluxbox-tweaks:282
+#, python-format
+msgid "Ir para a área %s"
+msgstr "移至工作區 %s"
+
+#: usr/bin/voidbr-fluxbox-tweaks:283
+#, python-format
+msgid "Mandar a janela para a área %s"
+msgstr "將視窗傳送到工作區 %s"

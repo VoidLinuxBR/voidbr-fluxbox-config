@@ -9,7 +9,8 @@ pipewire-pulse &
 picom --config ~/.config/picom/picom.conf &
 
 # Wallpaper (troca a cada 60s, começa com um fixo)
-voidbr-change-wallpaper "/usr/share/backgrounds/voidbr/fluxbox-tokyoight-voidbr.jpg" &
+# papel de parede e repetição do teclado do VoidBR Fluxbox Tweaks (~/.config/voidbr/x11-tweaks.conf)
+voidbr-x11-apply &
 
 # Daemon de notificações estilizado
 dunst -config ~/.config/dunst/dunstrc &

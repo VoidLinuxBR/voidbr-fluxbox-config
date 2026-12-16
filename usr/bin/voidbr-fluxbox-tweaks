@@ -1,0 +1,298 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+#
+#   voidbr-fluxbox-tweaks
+#   Created: ter 15 dez 2026 20:43:51 -04
+#   Altered: ter 15 dez 2026 20:43:51 -04
+#
+#   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
+#   Copyright (c) 2026, VoidLinuxBR Team
+#   Assembled By Vilmar Catafesta for the VoidBR project.
+#   All rights reserved.
+#
+#   - v1.0 (2026-12-15): Versão inicial — GTK4 + PyGObject, no padrão dos outros
+#     voidbr-*-tweaks, com a base comum dos sabores X11 (voidbr-utils:
+#     /usr/lib/voidbr/voidbr_x11_tweaks.py). Abas Aparência, Janelas (estilo,
+#     foco, borda, botões), Barra (polybar), Papel de parede, Áreas de trabalho,
+#     Teclado/mouse/touchpad (com a lista de atalhos do ~/.fluxbox/keys),
+#     Idioma e região e Tela de login; botões 👤 Usuário, 🗂️ Perfis,
+#     🔵 Padrão Fluxbox, ↩️ Padrão VoidBR e ✅ Aplicar. Textos traduzidos
+#     (gettext, domínio voidbr-fluxbox-tweaks).
+#
+#   Redistribution and use in source and binary forms, with or without
+#   modification, are permitted provided that the following conditions
+#   are met:
+#   1. Redistributions of source code must retain the above copyright
+#      notice, this list of conditions and the following disclaimer.
+#   2. Redistributions in binary form must reproduce the above copyright
+#      notice, this list of conditions and the following disclaimer in the
+#      documentation and/or other materials provided with the distribution.
+#
+#   THIS SOFTWARE IS PROVIDED BY Vilmar Catafesta ''AS IS'' AND ANY EXPRESS OR
+#   IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+#   OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+#   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+#   INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+#   NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+#   DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+#   THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+#   (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+#   THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+##############################################################################
+"""
+VoidBR Fluxbox Tweaks - ajustes do Fluxbox do VoidBR sem abrir arquivo de
+configuração.
+
+Requer: PyGObject (GTK4) e o voidbr-utils (base comum dos Tweaks X11).
+
+O que o app altera (sempre no usuário atual):
+    ~/.fluxbox/init        estilo, foco, botões da barra de título, áreas de
+                           trabalho (o Fluxbox recarrega na hora)
+    ~/.fluxbox/overlay     largura da borda (vale por cima do estilo)
+    ~/.fluxbox/startup     chama o voidbr-x11-apply (papel de parede e teclado)
+    ~/.config/polybar/config.ini   posição e altura da barra
+    aparência, papel de parede, teclado, mouse e touchpad: ver voidbr_x11_tweaks
+"""
+
+import glob
+import os
+import re
+import sys
+
+import gettext
+
+sys.path.insert(0, "/usr/lib/voidbr")
+import voidbr_x11_tweaks as x11  # noqa: E402
+
+gettext.bindtextdomain("voidbr-fluxbox-tweaks", "/usr/share/locale")
+_ = gettext.translation("voidbr-fluxbox-tweaks", "/usr/share/locale", fallback=True).gettext
+
+VERSAO = "1.0"
+FLUX = os.path.join(x11.HOME, ".fluxbox")
+INIT = os.path.join(FLUX, "init")
+OVERLAY = os.path.join(FLUX, "overlay")
+STARTUP = os.path.join(FLUX, "startup")
+KEYS = os.path.join(FLUX, "keys")
+POLYBAR = os.path.join(x11.CONFIG, "polybar", "config.ini")
+POLYBAR_LAUNCH = os.path.join(x11.CONFIG, "polybar", "launch.sh")
+
+FOCO = {"clique": "ClickToFocus", "mouse": "MouseFocus"}
+BOTOES = {"direita": ("Stick", "Minimize Maximize Close"),
+          "esquerda": ("Close Minimize Maximize", "Stick")}
+
+# nomes amigáveis das ações do ~/.fluxbox/keys
+ACOES = {
+    ":Close": _("Fechar a janela"), ":Kill": _("Forçar o fechamento"),
+    ":Maximize": _("Maximizar"), ":ToggleDecor": _("Mostrar/esconder a moldura"),
+    ":NextWindow": _("Próxima janela"), ":PrevWindow": _("Janela anterior"),
+    ":RootMenu": _("Menu do Fluxbox"), ":WorkspaceMenu": _("Menu das áreas de trabalho"),
+    ":Exit": _("Sair do Fluxbox"), ":Reconfigure": _("Recarregar o Fluxbox"),
+    ":Restart": _("Reiniciar o Fluxbox"), ":Minimize": _("Minimizar"),
+    ":Fullscreen": _("Tela cheia"), ":NextWorkspace": _("Próxima área de trabalho"),
+    ":PrevWorkspace": _("Área de trabalho anterior"),
+}
+
+
+def _init_ler(chave):
+    m = re.search(rf"^{re.escape(chave)}:\s*(.*)$", x11.ler(INIT) or "", flags=re.M)
+    return m.group(1).strip() if m else None
+
+
+def _init_gravar(pares):
+    txt = x11.ler(INIT) or ""
+    for chave, valor in pares.items():
+        txt = x11.trocar_chave(txt, rf"^{re.escape(chave)}:.*$", f"{chave}:\t{valor}")
+    x11.gravar(INIT, txt)
+
+
+def _expandir(caminho):
+    return os.path.expanduser(caminho or "")
+
+
+class Fluxbox(x11.Sabor):
+    nome = "Fluxbox"
+    chave = "fluxbox"
+    versao = VERSAO
+    app_id = "org.voidbr.FluxboxTweaks"
+    subtitulo = _("Aparência, janelas, barra, papel de parede, áreas de trabalho, teclado e mouse")
+    campos = {"gtk_tema", "icones", "cursor", "cursor_tamanho", "fonte",
+              "tema_janela", "foco", "borda", "botoes",
+              "barra_posicao", "barra_altura",
+              "areas",
+              "papel", "papel_modo", "papel_trocar",
+              "repeticao_atraso", "repeticao_taxa",
+              "toque", "rolagem_natural", "velocidade"}
+    PADRAO = {
+        "gtk_tema": "Tokyonight-Dark-Theme", "icones": "Tokyonight-Dark-Icons",
+        "cursor": "Nordic-cursors", "cursor_tamanho": 24, "fonte": "Sans 10",
+        "tema_janela": "~/.fluxbox/styles/TokyoNight/theme.cfg", "foco": "clique",
+        "borda": 1, "botoes": "direita",
+        "barra_posicao": "top", "barra_altura": 30,
+        "areas": 5,
+        "papel": "/usr/share/backgrounds/voidbr/fluxbox-tokyoight-voidbr.jpg",
+        "papel_modo": "fill", "papel_trocar": True,
+        "repeticao_atraso": 500, "repeticao_taxa": 30,
+        "toque": True, "rolagem_natural": False, "velocidade": 0,
+    }
+    arquivos_skel = [".fluxbox", ".config/polybar", ".fehbg",
+                     ".config/voidbr/x11-tweaks.conf"] + x11.ARQ_GTK
+    editar = [(_("📝 Editar os atalhos (~/.fluxbox/keys)"), KEYS),
+              (_("📝 Editar o startup (~/.fluxbox/startup)"), STARTUP)]
+    tooltip_sabor = _("Volta ao Fluxbox original: a configuração de fábrica, com a barra do "
+                      "próprio Fluxbox, sem a polybar nem nada do VoidBR.")
+    tooltip_voidbr = _("Volta ao visual VoidBR completo: estilo Tokyo Night, polybar, atalhos "
+                       "e papel de parede.")
+    dica_padrao_sabor = _("A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica "
+                          "no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de "
+                          "parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode "
+                          "voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais "
+                          "ficam guardados em ~/.voidbr-skel-backup-<data>.")
+    nota_barra = _("A barra do VoidBR é a polybar (~/.config/polybar/config.ini).")
+    opcoes_barra_altura = (20, 48, 2)
+
+    def rodando(self):
+        return x11.tem_x() and x11.rodando("fluxbox")
+
+    # ----- janelas -----
+    def temas_janela(self):
+        lista = []
+        for pasta in (os.path.join(FLUX, "styles"), "/usr/share/fluxbox/styles"):
+            for d in sorted(glob.glob(os.path.join(pasta, "*")), key=str.lower):
+                if os.path.isdir(d) and os.path.isfile(os.path.join(d, "theme.cfg")):
+                    valor = os.path.join(d, "theme.cfg")
+                elif os.path.isfile(d):
+                    valor = d
+                else:
+                    continue
+                if valor.startswith(x11.HOME + "/"):
+                    valor = "~" + valor[len(x11.HOME):]
+                lista.append((valor, os.path.basename(d)))
+        return lista
+
+    def ler_janelas(self, v):
+        estilo = _init_ler("session.styleFile")
+        if estilo:
+            v["tema_janela"] = estilo
+        foco = _init_ler("session.screen0.focusModel")
+        v["foco"] = "mouse" if foco and foco != "ClickToFocus" else "clique"
+        esq = _init_ler("session.titlebar.left") or ""
+        v["botoes"] = "esquerda" if "Close" in esq else "direita"
+        m = re.search(r"^[ \t]*window\.borderWidth\s*:\s*(\d+)", x11.ler(OVERLAY) or "", flags=re.M)
+        if m:
+            v["borda"] = int(m.group(1))
+
+    def gravar_janelas(self, v):
+        esq, dir_ = BOTOES.get(v["botoes"], BOTOES["direita"])
+        _init_gravar({"session.styleFile": v["tema_janela"],
+                      "session.screen0.focusModel": FOCO.get(v["foco"], "ClickToFocus"),
+                      "session.titlebar.left": esq, "session.titlebar.right": dir_,
+                      # o papel de parede é do voidbr-x11-apply: o estilo não pinta o fundo
+                      "session.screen0.rootCommand": ""})
+        txt = x11.ler(OVERLAY) or ""
+        txt = x11.trocar_chave(txt, r"^[ \t]*window\.borderWidth\s*:.*$",
+                               f"window.borderWidth: {int(v['borda'])}")
+        txt = x11.trocar_chave(txt, r"^[ \t]*!?\s*background\s*:.*$", "background: none")
+        x11.gravar(OVERLAY, txt)
+
+    # ----- barra (polybar) -----
+    def _polybar(self):
+        return x11.ler(POLYBAR)
+
+    def ler_barra(self, v):
+        txt = self._polybar()
+        if not txt:
+            return
+        m = re.search(r"^\[bar/main\](.*?)(?=^\[|\Z)", txt, flags=re.M | re.S)
+        if not m:
+            return
+        bloco = m.group(1)
+        b = re.search(r"^[ \t]*bottom\s*=\s*(\w+)", bloco, flags=re.M)
+        v["barra_posicao"] = "bottom" if b and b.group(1).lower() == "true" else "top"
+        h = re.search(r"^[ \t]*height\s*=\s*(\d+)", bloco, flags=re.M)
+        if h:
+            v["barra_altura"] = int(h.group(1))
+
+    def gravar_barra(self, v):
+        txt = self._polybar()
+        if not txt:
+            raise RuntimeError(_("%s não existe (use o Padrão VoidBR).") % POLYBAR)
+        m = re.search(r"^\[bar/main\]\n(.*?)(?=^\[|\Z)", txt, flags=re.M | re.S)
+        if not m:
+            raise RuntimeError(_("a seção [bar/main] não está no %s.") % POLYBAR)
+        bloco = m.group(1)
+        bloco = x11.trocar_chave(bloco, r"^[ \t]*bottom\s*=.*$",
+                                 f"bottom = {'true' if v['barra_posicao'] == 'bottom' else 'false'}")
+        bloco = x11.trocar_chave(bloco, r"^[ \t]*height\s*=.*$", f"height = {int(v['barra_altura'])}")
+        x11.gravar(POLYBAR, txt[:m.start(1)] + bloco + txt[m.end(1):])
+
+    # ----- áreas de trabalho -----
+    def ler_areas(self, v):
+        try:
+            v["areas"] = int(_init_ler("session.screen0.workspaces") or v["areas"])
+        except ValueError:
+            pass
+
+    def gravar_areas(self, v):
+        _init_gravar({"session.screen0.workspaces": int(v["areas"])})
+
+    # ----- papel de parede e teclado: voidbr-x11-apply no startup -----
+    def _garantir_apply(self):
+        txt = x11.ler(STARTUP)
+        if txt is None or "voidbr-x11-apply" in txt:
+            return
+        # o papel de parede antigo (voidbr-change-wallpaper/fehbg) dá lugar ao apply
+        txt = re.sub(r"^[^#\n]*(voidbr-change-wallpaper|\.fehbg|fbsetbg)[^\n]*\n", "", txt,
+                     flags=re.M)
+        linha = "voidbr-x11-apply &\n"
+        if re.search(r"^[ \t]*exec\s+fluxbox", txt, flags=re.M):
+            txt = re.sub(r"^(\s*exec\s+fluxbox)", linha + r"\1", txt, count=1, flags=re.M)
+        else:
+            txt += linha
+        x11.gravar(STARTUP, txt)
+        _init_gravar({"session.screen0.rootCommand": ""})
+
+    def gravar_papel(self, v):
+        self._garantir_apply()
+        x11.papel_gravar(v)
+
+    def gravar_teclado(self, v):
+        self._garantir_apply()
+        x11.teclado_gravar(v)
+
+    # ----- recarregar -----
+    def recarregar(self, grupos):
+        if grupos & {"janelas", "areas"}:
+            # SIGUSR2 = Reconfigure (relê o init, o estilo e o overlay)
+            x11.rodar(["pkill", "-USR2", "-u", str(os.getuid()), "-x", "fluxbox"])
+        if "barra" in grupos and os.access(POLYBAR_LAUNCH, os.X_OK):
+            x11.soltar([POLYBAR_LAUNCH])
+
+    def atalhos(self):
+        lista = []
+        for linha in (x11.ler(KEYS) or "").splitlines():
+            m = re.match(r"^[ \t]*((?:Mod\d|Shift|Control|Mod1|None)(?:\s+\S+)*?)\s*:(\S+)(?:\s+(.*))?$",
+                         linha)
+            if not m or linha.lstrip().startswith(("!", "#")):
+                continue
+            teclas = m.group(1).replace("Mod4", "Super").replace("Mod1", "Alt").replace(" ", "+")
+            acao, resto = ":" + m.group(2), (m.group(3) or "").strip()
+            if acao == ":ExecCommand":
+                descr = resto
+            elif acao in (":Workspace", ":SendToWorkspace"):
+                descr = (_("Ir para a área %s") if acao == ":Workspace" else
+                         _("Mandar a janela para a área %s")) % resto
+            else:
+                descr = ACOES.get(acao, acao[1:] + (" " + resto if resto else ""))
+            lista.append((teclas, descr))
+        return lista
+
+    def padrao_sabor(self):
+        # backup feito: o Fluxbox cria a configuração de fábrica no próximo login
+        import shutil
+        if os.path.isdir(FLUX):
+            shutil.rmtree(FLUX)
+        return False
+
+
+if __name__ == "__main__":
+    sys.exit(x11.main(Fluxbox()))

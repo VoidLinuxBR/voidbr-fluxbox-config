@@ -53,6 +53,7 @@ Mod4 Control Left  :PrevWorkspace
 
 ! --- Ajuda / Atalhos ---
 Mod4 F1           :ExecCommand voidbr-fluxbox-shortcuts
+Mod4 Shift t      :ExecCommand voidbr-fluxbox-tweaks
 
 ! --- Sistema ---
 Mod4 Shift e       :ExecCommand rofi -show power-menu -modi power-menu:~/.fluxbox/scripts/powermenu.sh -theme ~/.config/rofi/tokyonight.rasi

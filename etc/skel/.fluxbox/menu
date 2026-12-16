@@ -13,6 +13,7 @@
 [encoding] {UTF-8}
       [exec] (Terminal) {xfce4-terminal}
       [exec] (Firefox) {firefox}
+      [exec] (VoidBR Fluxbox Tweaks) {voidbr-fluxbox-tweaks}
 [submenu] (Fluxbox menu)
       [config] (Configure)
 [submenu] (System Styles) {Choose a style...}

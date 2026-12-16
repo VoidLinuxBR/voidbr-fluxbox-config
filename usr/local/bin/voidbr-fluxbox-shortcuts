@@ -65,6 +65,7 @@ SHORTCUTS = [
     ]),
     (_("VoidBR"), [
         ("Super + F1", _("Atalhos do VoidBR Fluxbox")),
+        ("Super + Shift + T", "VoidBR Fluxbox Tweaks"),
     ]),
 ]
 

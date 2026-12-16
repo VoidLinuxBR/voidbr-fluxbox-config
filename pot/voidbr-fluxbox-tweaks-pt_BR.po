@@ -1,0 +1,123 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-fluxbox-tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-fluxbox-tweaks\n"
+"POT-Creation-Date: 2026-12-15 17:42-0400\n"
+"PO-Revision-Date: 2026-12-15 17:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: usr/bin/voidbr-fluxbox-tweaks:85
+msgid "Fechar a janela"
+msgstr "Fechar a janela"
+
+#: usr/bin/voidbr-fluxbox-tweaks:85
+msgid "Forçar o fechamento"
+msgstr "Forçar o fechamento"
+
+#: usr/bin/voidbr-fluxbox-tweaks:86
+msgid "Maximizar"
+msgstr "Maximizar"
+
+#: usr/bin/voidbr-fluxbox-tweaks:86
+msgid "Mostrar/esconder a moldura"
+msgstr "Mostrar/esconder a moldura"
+
+#: usr/bin/voidbr-fluxbox-tweaks:87
+msgid "Próxima janela"
+msgstr "Próxima janela"
+
+#: usr/bin/voidbr-fluxbox-tweaks:87
+msgid "Janela anterior"
+msgstr "Janela anterior"
+
+#: usr/bin/voidbr-fluxbox-tweaks:88
+msgid "Menu do Fluxbox"
+msgstr "Menu do Fluxbox"
+
+#: usr/bin/voidbr-fluxbox-tweaks:88
+msgid "Menu das áreas de trabalho"
+msgstr "Menu das áreas de trabalho"
+
+#: usr/bin/voidbr-fluxbox-tweaks:89
+msgid "Sair do Fluxbox"
+msgstr "Sair do Fluxbox"
+
+#: usr/bin/voidbr-fluxbox-tweaks:89
+msgid "Recarregar o Fluxbox"
+msgstr "Recarregar o Fluxbox"
+
+#: usr/bin/voidbr-fluxbox-tweaks:90
+msgid "Reiniciar o Fluxbox"
+msgstr "Reiniciar o Fluxbox"
+
+#: usr/bin/voidbr-fluxbox-tweaks:90
+msgid "Minimizar"
+msgstr "Minimizar"
+
+#: usr/bin/voidbr-fluxbox-tweaks:91
+msgid "Tela cheia"
+msgstr "Tela cheia"
+
+#: usr/bin/voidbr-fluxbox-tweaks:91
+msgid "Próxima área de trabalho"
+msgstr "Próxima área de trabalho"
+
+#: usr/bin/voidbr-fluxbox-tweaks:92
+msgid "Área de trabalho anterior"
+msgstr "Área de trabalho anterior"
+
+#: usr/bin/voidbr-fluxbox-tweaks:117
+msgid "Aparência, janelas, barra, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "Aparência, janelas, barra, papel de parede, áreas de trabalho, teclado e mouse"
+
+#: usr/bin/voidbr-fluxbox-tweaks:139
+msgid "📝 Editar os atalhos (~/.fluxbox/keys)"
+msgstr "📝 Editar os atalhos (~/.fluxbox/keys)"
+
+#: usr/bin/voidbr-fluxbox-tweaks:140
+msgid "📝 Editar o startup (~/.fluxbox/startup)"
+msgstr "📝 Editar o startup (~/.fluxbox/startup)"
+
+#: usr/bin/voidbr-fluxbox-tweaks:141
+msgid "Volta ao Fluxbox original: a configuração de fábrica, com a barra do próprio Fluxbox, sem a polybar nem nada do VoidBR."
+msgstr "Volta ao Fluxbox original: a configuração de fábrica, com a barra do próprio Fluxbox, sem a polybar nem nada do VoidBR."
+
+#: usr/bin/voidbr-fluxbox-tweaks:143
+msgid "Volta ao visual VoidBR completo: estilo Tokyo Night, polybar, atalhos e papel de parede."
+msgstr "Volta ao visual VoidBR completo: estilo Tokyo Night, polybar, atalhos e papel de parede."
+
+#: usr/bin/voidbr-fluxbox-tweaks:145
+msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+
+#: usr/bin/voidbr-fluxbox-tweaks:150
+msgid "A barra do VoidBR é a polybar (~/.config/polybar/config.ini)."
+msgstr "A barra do VoidBR é a polybar (~/.config/polybar/config.ini)."
+
+#: usr/bin/voidbr-fluxbox-tweaks:218
+#, python-format
+msgid "%s não existe (use o Padrão VoidBR)."
+msgstr "%s não existe (use o Padrão VoidBR)."
+
+#: usr/bin/voidbr-fluxbox-tweaks:221
+#, python-format
+msgid "a seção [bar/main] não está no %s."
+msgstr "a seção [bar/main] não está no %s."
+
+#: usr/bin/voidbr-fluxbox-tweaks:282
+#, python-format
+msgid "Ir para a área %s"
+msgstr "Ir para a área %s"
+
+#: usr/bin/voidbr-fluxbox-tweaks:283
+#, python-format
+msgid "Mandar a janela para a área %s"
+msgstr "Mandar a janela para a área %s"

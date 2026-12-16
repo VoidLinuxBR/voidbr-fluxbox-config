@@ -1,0 +1,123 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-fluxbox-tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-fluxbox-tweaks\n"
+"POT-Creation-Date: 2026-12-15 17:42-0400\n"
+"PO-Revision-Date: 2026-12-15 17:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/bin/voidbr-fluxbox-tweaks:85
+msgid "Fechar a janela"
+msgstr "창 닫기"
+
+#: usr/bin/voidbr-fluxbox-tweaks:85
+msgid "Forçar o fechamento"
+msgstr "강제로 닫기"
+
+#: usr/bin/voidbr-fluxbox-tweaks:86
+msgid "Maximizar"
+msgstr "최대화"
+
+#: usr/bin/voidbr-fluxbox-tweaks:86
+msgid "Mostrar/esconder a moldura"
+msgstr "테두리 보이기/숨기기"
+
+#: usr/bin/voidbr-fluxbox-tweaks:87
+msgid "Próxima janela"
+msgstr "다음 창"
+
+#: usr/bin/voidbr-fluxbox-tweaks:87
+msgid "Janela anterior"
+msgstr "이전 창"
+
+#: usr/bin/voidbr-fluxbox-tweaks:88
+msgid "Menu do Fluxbox"
+msgstr "Fluxbox 메뉴"
+
+#: usr/bin/voidbr-fluxbox-tweaks:88
+msgid "Menu das áreas de trabalho"
+msgstr "작업 공간 메뉴"
+
+#: usr/bin/voidbr-fluxbox-tweaks:89
+msgid "Sair do Fluxbox"
+msgstr "Fluxbox 종료"
+
+#: usr/bin/voidbr-fluxbox-tweaks:89
+msgid "Recarregar o Fluxbox"
+msgstr "Fluxbox 다시 불러오기"
+
+#: usr/bin/voidbr-fluxbox-tweaks:90
+msgid "Reiniciar o Fluxbox"
+msgstr "Fluxbox 다시 시작"
+
+#: usr/bin/voidbr-fluxbox-tweaks:90
+msgid "Minimizar"
+msgstr "최소화"
+
+#: usr/bin/voidbr-fluxbox-tweaks:91
+msgid "Tela cheia"
+msgstr "전체 화면"
+
+#: usr/bin/voidbr-fluxbox-tweaks:91
+msgid "Próxima área de trabalho"
+msgstr "다음 작업 공간"
+
+#: usr/bin/voidbr-fluxbox-tweaks:92
+msgid "Área de trabalho anterior"
+msgstr "이전 작업 공간"
+
+#: usr/bin/voidbr-fluxbox-tweaks:117
+msgid "Aparência, janelas, barra, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "모양, 창, 바, 배경 화면, 작업 공간, 키보드와 마우스"
+
+#: usr/bin/voidbr-fluxbox-tweaks:139
+msgid "📝 Editar os atalhos (~/.fluxbox/keys)"
+msgstr "📝 단축키 편집 (~/.fluxbox/keys)"
+
+#: usr/bin/voidbr-fluxbox-tweaks:140
+msgid "📝 Editar o startup (~/.fluxbox/startup)"
+msgstr "📝 startup 편집 (~/.fluxbox/startup)"
+
+#: usr/bin/voidbr-fluxbox-tweaks:141
+msgid "Volta ao Fluxbox original: a configuração de fábrica, com a barra do próprio Fluxbox, sem a polybar nem nada do VoidBR."
+msgstr "원래 Fluxbox로: 출고 설정, Fluxbox 자체 바, polybar와 VoidBR 없음."
+
+#: usr/bin/voidbr-fluxbox-tweaks:143
+msgid "Volta ao visual VoidBR completo: estilo Tokyo Night, polybar, atalhos e papel de parede."
+msgstr "VoidBR 전체 모양으로: Tokyo Night 스타일, polybar, 단축키, 배경 화면."
+
+#: usr/bin/voidbr-fluxbox-tweaks:145
+msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "~/.fluxbox 폴더가 빠지고, 다음 로그인 때 Fluxbox가 출고 설정을 만듭니다: Fluxbox 자체 바, polybar와 VoidBR 배경 화면 없음. 되돌리려면 VoidBR 기본값 버튼을 쓰거나 터미널에서 voidbr-fluxbox-tweaks --padrao-voidbr를 실행하세요. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+#: usr/bin/voidbr-fluxbox-tweaks:150
+msgid "A barra do VoidBR é a polybar (~/.config/polybar/config.ini)."
+msgstr "VoidBR 바는 polybar입니다 (~/.config/polybar/config.ini)."
+
+#: usr/bin/voidbr-fluxbox-tweaks:218
+#, python-format
+msgid "%s não existe (use o Padrão VoidBR)."
+msgstr "%s이(가) 없습니다 (VoidBR 기본값을 사용하세요)."
+
+#: usr/bin/voidbr-fluxbox-tweaks:221
+#, python-format
+msgid "a seção [bar/main] não está no %s."
+msgstr "%s에 [bar/main] 섹션이 없습니다."
+
+#: usr/bin/voidbr-fluxbox-tweaks:282
+#, python-format
+msgid "Ir para a área %s"
+msgstr "작업 공간 %s(으)로 이동"
+
+#: usr/bin/voidbr-fluxbox-tweaks:283
+#, python-format
+msgid "Mandar a janela para a área %s"
+msgstr "창을 작업 공간 %s(으)로 보내기"

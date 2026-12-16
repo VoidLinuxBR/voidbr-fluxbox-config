@@ -1,0 +1,203 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-fluxbox-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-fluxbox-shortcuts\n"
+"POT-Creation-Date: 2026-12-15 17:42-0400\n"
+"PO-Revision-Date: 2026-12-15 17:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:16
+msgid "Geral"
+msgstr "一般"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:17
+msgid "Abrir terminal"
+msgstr "開啟終端機"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:18
+msgid "Abrir lançador de aplicativos (rofi)"
+msgstr "開啟應用程式啟動器（rofi）"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:19
+msgid "Abrir lançador de comandos (rofi run)"
+msgstr "開啟指令啟動器（rofi run）"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:20
+msgid "Abrir gerenciador de arquivos"
+msgstr "開啟檔案管理員"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:21
+msgid "Abrir navegador"
+msgstr "開啟瀏覽器"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:22
+msgid "Bloquear tela"
+msgstr "鎖定螢幕"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:23
+msgid "Recarregar configuração do Fluxbox"
+msgstr "重新載入 Fluxbox 設定"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:24
+msgid "Menu de energia (desligar/reiniciar/logout)"
+msgstr "電源選單（關機/重新啟動/登出）"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:25
+msgid "Encerrar processo em foco (xkill)"
+msgstr "結束焦點所在的處理程序（xkill）"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:26
+msgid "Capturar tela"
+msgstr "截圖"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:28
+msgid "Janelas"
+msgstr "視窗"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:29
+msgid "Fechar janela em foco"
+msgstr "關閉目前視窗"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:30
+msgid "Matar janela em foco (kill)"
+msgstr "強制結束焦點視窗（kill）"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:31
+msgid "Tela cheia"
+msgstr "全螢幕"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:32
+msgid "Maximizar janela"
+msgstr "最大化視窗"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:33
+msgid "Alternar decorações da janela"
+msgstr "切換視窗裝飾"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:34
+msgid "Próxima janela"
+msgstr "下一個視窗"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:35
+msgid "Janela anterior"
+msgstr "上一個視窗"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:36
+msgid "Alternar entre janelas"
+msgstr "在視窗之間切換"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:37
+msgid "Alternar entre janelas (ordem inversa)"
+msgstr "在視窗之間切換（逆序）"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:39
+msgid "Encaixe de Janelas"
+msgstr "視窗貼靠"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:40
+msgid "Encaixar na metade esquerda"
+msgstr "貼靠到左半邊"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:41
+msgid "Encaixar na metade direita"
+msgstr "貼靠到右半邊"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:42
+msgid "Encaixar na metade superior"
+msgstr "貼靠到上半邊"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:43
+msgid "Encaixar na metade inferior"
+msgstr "貼靠到下半邊"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:45
+msgid "Áreas de Trabalho"
+msgstr "工作區"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:46 usr/local/bin/voidbr-fluxbox-shortcuts:63
+msgid "Alternar área de trabalho"
+msgstr "切換工作區"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:47
+msgid "Mover janela para a área de trabalho"
+msgstr "將視窗移到工作區"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:48
+msgid "Próxima área de trabalho"
+msgstr "下一個工作區"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:49
+msgid "Área de trabalho anterior"
+msgstr "上一個工作區"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:51
+msgid "Multimídia"
+msgstr "多媒體"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:52
+msgid "Aumentar volume"
+msgstr "提高音量"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:53
+msgid "Diminuir volume"
+msgstr "降低音量"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:54
+msgid "Ativar/Desativar mudo"
+msgstr "靜音/取消靜音"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:55
+msgid "Aumentar brilho"
+msgstr "提高亮度"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:56
+msgid "Diminuir brilho"
+msgstr "降低亮度"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:58
+msgid "Mouse"
+msgstr "滑鼠"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:59
+msgid "Menu de aplicativos (root menu)"
+msgstr "應用程式選單（root menu）"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:60
+msgid "Menu de janelas/workspace"
+msgstr "視窗/工作區選單"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:61
+msgid "Mover janela"
+msgstr "移動視窗"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:62
+msgid "Redimensionar janela"
+msgstr "調整視窗大小"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:64
+msgid "Enrolar/desenrolar janela (shade)"
+msgstr "捲起/展開視窗（shade）"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:66
+msgid "VoidBR"
+msgstr "VoidBR"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:67 usr/local/bin/voidbr-fluxbox-shortcuts:85 usr/local/bin/voidbr-fluxbox-shortcuts:96
+msgid "Atalhos do VoidBR Fluxbox"
+msgstr "VoidBR Fluxbox 快速鍵"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:107
+msgid "Pesquisar atalhos..."
+msgstr "搜尋快速鍵..."
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:145
+msgid "Fechar"
+msgstr "關閉"

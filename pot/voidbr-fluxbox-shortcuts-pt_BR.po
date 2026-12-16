@@ -1,0 +1,203 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-fluxbox-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-fluxbox-shortcuts\n"
+"POT-Creation-Date: 2026-12-15 17:42-0400\n"
+"PO-Revision-Date: 2026-12-15 17:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:16
+msgid "Geral"
+msgstr "Geral"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:17
+msgid "Abrir terminal"
+msgstr "Abrir terminal"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:18
+msgid "Abrir lançador de aplicativos (rofi)"
+msgstr "Abrir lançador de aplicativos (rofi)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:19
+msgid "Abrir lançador de comandos (rofi run)"
+msgstr "Abrir lançador de comandos (rofi run)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:20
+msgid "Abrir gerenciador de arquivos"
+msgstr "Abrir gerenciador de arquivos"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:21
+msgid "Abrir navegador"
+msgstr "Abrir navegador"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:22
+msgid "Bloquear tela"
+msgstr "Bloquear tela"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:23
+msgid "Recarregar configuração do Fluxbox"
+msgstr "Recarregar configuração do Fluxbox"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:24
+msgid "Menu de energia (desligar/reiniciar/logout)"
+msgstr "Menu de energia (desligar/reiniciar/logout)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:25
+msgid "Encerrar processo em foco (xkill)"
+msgstr "Encerrar processo em foco (xkill)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:26
+msgid "Capturar tela"
+msgstr "Capturar tela"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:28
+msgid "Janelas"
+msgstr "Janelas"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:29
+msgid "Fechar janela em foco"
+msgstr "Fechar janela em foco"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:30
+msgid "Matar janela em foco (kill)"
+msgstr "Matar janela em foco (kill)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:31
+msgid "Tela cheia"
+msgstr "Tela cheia"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:32
+msgid "Maximizar janela"
+msgstr "Maximizar janela"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:33
+msgid "Alternar decorações da janela"
+msgstr "Alternar decorações da janela"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:34
+msgid "Próxima janela"
+msgstr "Próxima janela"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:35
+msgid "Janela anterior"
+msgstr "Janela anterior"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:36
+msgid "Alternar entre janelas"
+msgstr "Alternar entre janelas"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:37
+msgid "Alternar entre janelas (ordem inversa)"
+msgstr "Alternar entre janelas (ordem inversa)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:39
+msgid "Encaixe de Janelas"
+msgstr "Encaixe de Janelas"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:40
+msgid "Encaixar na metade esquerda"
+msgstr "Encaixar na metade esquerda"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:41
+msgid "Encaixar na metade direita"
+msgstr "Encaixar na metade direita"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:42
+msgid "Encaixar na metade superior"
+msgstr "Encaixar na metade superior"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:43
+msgid "Encaixar na metade inferior"
+msgstr "Encaixar na metade inferior"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:45
+msgid "Áreas de Trabalho"
+msgstr "Áreas de Trabalho"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:46 usr/local/bin/voidbr-fluxbox-shortcuts:63
+msgid "Alternar área de trabalho"
+msgstr "Alternar área de trabalho"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:47
+msgid "Mover janela para a área de trabalho"
+msgstr "Mover janela para a área de trabalho"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:48
+msgid "Próxima área de trabalho"
+msgstr "Próxima área de trabalho"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:49
+msgid "Área de trabalho anterior"
+msgstr "Área de trabalho anterior"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:51
+msgid "Multimídia"
+msgstr "Multimídia"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:52
+msgid "Aumentar volume"
+msgstr "Aumentar volume"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:53
+msgid "Diminuir volume"
+msgstr "Diminuir volume"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:54
+msgid "Ativar/Desativar mudo"
+msgstr "Ativar/Desativar mudo"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:55
+msgid "Aumentar brilho"
+msgstr "Aumentar brilho"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:56
+msgid "Diminuir brilho"
+msgstr "Diminuir brilho"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:58
+msgid "Mouse"
+msgstr "Mouse"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:59
+msgid "Menu de aplicativos (root menu)"
+msgstr "Menu de aplicativos (root menu)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:60
+msgid "Menu de janelas/workspace"
+msgstr "Menu de janelas/workspace"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:61
+msgid "Mover janela"
+msgstr "Mover janela"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:62
+msgid "Redimensionar janela"
+msgstr "Redimensionar janela"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:64
+msgid "Enrolar/desenrolar janela (shade)"
+msgstr "Enrolar/desenrolar janela (shade)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:66
+msgid "VoidBR"
+msgstr "VoidBR"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:67 usr/local/bin/voidbr-fluxbox-shortcuts:85 usr/local/bin/voidbr-fluxbox-shortcuts:96
+msgid "Atalhos do VoidBR Fluxbox"
+msgstr "Atalhos do VoidBR Fluxbox"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:107
+msgid "Pesquisar atalhos..."
+msgstr "Pesquisar atalhos..."
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:145
+msgid "Fechar"
+msgstr "Fechar"

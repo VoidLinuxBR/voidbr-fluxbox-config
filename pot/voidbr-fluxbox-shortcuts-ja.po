@@ -1,0 +1,203 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-fluxbox-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-fluxbox-shortcuts\n"
+"POT-Creation-Date: 2026-12-15 17:42-0400\n"
+"PO-Revision-Date: 2026-12-15 17:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:16
+msgid "Geral"
+msgstr "全般"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:17
+msgid "Abrir terminal"
+msgstr "端末を開く"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:18
+msgid "Abrir lançador de aplicativos (rofi)"
+msgstr "アプリランチャーを開く (rofi)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:19
+msgid "Abrir lançador de comandos (rofi run)"
+msgstr "コマンドランチャーを開く (rofi run)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:20
+msgid "Abrir gerenciador de arquivos"
+msgstr "ファイルマネージャーを開く"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:21
+msgid "Abrir navegador"
+msgstr "ブラウザーを開く"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:22
+msgid "Bloquear tela"
+msgstr "画面をロック"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:23
+msgid "Recarregar configuração do Fluxbox"
+msgstr "Fluxbox の設定を再読み込み"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:24
+msgid "Menu de energia (desligar/reiniciar/logout)"
+msgstr "電源メニュー (シャットダウン/再起動/ログアウト)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:25
+msgid "Encerrar processo em foco (xkill)"
+msgstr "フォーカス中のプロセスを終了 (xkill)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:26
+msgid "Capturar tela"
+msgstr "スクリーンショット"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:28
+msgid "Janelas"
+msgstr "ウィンドウ"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:29
+msgid "Fechar janela em foco"
+msgstr "フォーカス中のウィンドウを閉じる"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:30
+msgid "Matar janela em foco (kill)"
+msgstr "フォーカス中のウィンドウを強制終了 (kill)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:31
+msgid "Tela cheia"
+msgstr "全画面"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:32
+msgid "Maximizar janela"
+msgstr "ウィンドウを最大化"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:33
+msgid "Alternar decorações da janela"
+msgstr "ウィンドウの装飾を切り替え"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:34
+msgid "Próxima janela"
+msgstr "次のウィンドウ"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:35
+msgid "Janela anterior"
+msgstr "前のウィンドウ"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:36
+msgid "Alternar entre janelas"
+msgstr "ウィンドウを切り替え"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:37
+msgid "Alternar entre janelas (ordem inversa)"
+msgstr "ウィンドウを切り替え (逆順)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:39
+msgid "Encaixe de Janelas"
+msgstr "ウィンドウのスナップ"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:40
+msgid "Encaixar na metade esquerda"
+msgstr "左半分にスナップ"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:41
+msgid "Encaixar na metade direita"
+msgstr "右半分にスナップ"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:42
+msgid "Encaixar na metade superior"
+msgstr "上半分にスナップ"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:43
+msgid "Encaixar na metade inferior"
+msgstr "下半分にスナップ"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:45
+msgid "Áreas de Trabalho"
+msgstr "ワークスペース"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:46 usr/local/bin/voidbr-fluxbox-shortcuts:63
+msgid "Alternar área de trabalho"
+msgstr "ワークスペースを切り替え"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:47
+msgid "Mover janela para a área de trabalho"
+msgstr "ウィンドウをワークスペースへ移動"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:48
+msgid "Próxima área de trabalho"
+msgstr "次のワークスペース"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:49
+msgid "Área de trabalho anterior"
+msgstr "前のワークスペース"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:51
+msgid "Multimídia"
+msgstr "マルチメディア"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:52
+msgid "Aumentar volume"
+msgstr "音量を上げる"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:53
+msgid "Diminuir volume"
+msgstr "音量を下げる"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:54
+msgid "Ativar/Desativar mudo"
+msgstr "ミュートの切り替え"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:55
+msgid "Aumentar brilho"
+msgstr "明るさを上げる"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:56
+msgid "Diminuir brilho"
+msgstr "明るさを下げる"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:58
+msgid "Mouse"
+msgstr "マウス"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:59
+msgid "Menu de aplicativos (root menu)"
+msgstr "アプリメニュー (root menu)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:60
+msgid "Menu de janelas/workspace"
+msgstr "ウィンドウ/ワークスペースメニュー"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:61
+msgid "Mover janela"
+msgstr "ウィンドウを移動"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:62
+msgid "Redimensionar janela"
+msgstr "ウィンドウのサイズを変更"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:64
+msgid "Enrolar/desenrolar janela (shade)"
+msgstr "ウィンドウを巻き上げ/戻す (shade)"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:66
+msgid "VoidBR"
+msgstr "VoidBR"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:67 usr/local/bin/voidbr-fluxbox-shortcuts:85 usr/local/bin/voidbr-fluxbox-shortcuts:96
+msgid "Atalhos do VoidBR Fluxbox"
+msgstr "VoidBR Fluxbox のショートカット"
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:107
+msgid "Pesquisar atalhos..."
+msgstr "ショートカットを検索..."
+
+#: usr/local/bin/voidbr-fluxbox-shortcuts:145
+msgid "Fechar"
+msgstr "閉じる"

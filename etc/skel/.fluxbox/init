@@ -16,7 +16,7 @@ session.screen0.opaqueMove:	true
 session.screen0.menuSearch:	itemstart
 session.screen0.windowMenu:	
 session.screen0.fullMaximization:	true
-session.screen0.rootCommand:	feh --bg-fill ~/.fluxbox/wallpaper.jpg
+session.screen0.rootCommand:	
 session.screen0.defaultDeco:	NORMAL
 session.screen0.workspaces:	5
 session.screen0.maxIgnoreIncrement:	true
